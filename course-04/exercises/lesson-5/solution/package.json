@@ -23,10 +23,10 @@
     "aws-sdk": "^2.492.0",
     "serverless-aws-documentation": "^1.1.0",
     "serverless-reqvalidator-plugin": "^1.0.3",
-    "serverless-webpack": "^5.3.1",
+    "serverless-webpack": "^5.16.2",
     "ts-loader": "^5.4.5",
     "typescript": "^3.5.3",
-    "webpack": "^4.35.3"
+    "webpack": "^5.113.0"
   },
   "author": "Ivan Mushketyk",
   "license": "MIT"
